@@ -1,1 +1,0 @@
-console.log('Afran Media Surge site loaded');
